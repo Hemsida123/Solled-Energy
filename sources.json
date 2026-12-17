@@ -1,0 +1,57 @@
+{
+  "domain": "https://www.solledenergy.se",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://www.solledenergy.se/wp-content/uploads/2026/07/logo-db.webp",
+      "role": "logo",
+      "alt": "Solled Energy AB",
+      "file": "00-logo.webp",
+      "key": "solledenergy"
+    },
+    {
+      "url": "https://www.solledenergy.se/wp-content/uploads/2026/07/20240725_172339-scaled-1.jpg",
+      "role": "hero",
+      "alt": "Installation från Solled Energys webbplats",
+      "file": "01-hero.webp",
+      "key": "solledenergy"
+    },
+    {
+      "url": "https://www.solledenergy.se/wp-content/uploads/2026/07/20240617_123336-scaled-1.jpg",
+      "role": "photo",
+      "alt": "Installation från Solled Energys webbplats",
+      "file": "02-photo.webp",
+      "key": "solledenergy"
+    },
+    {
+      "url": "https://www.solledenergy.se/wp-content/uploads/2026/07/20240319_144500-scaled-1.jpg",
+      "role": "photo",
+      "alt": "Installation från Solled Energys webbplats",
+      "file": "03-photo.webp",
+      "key": "solledenergy"
+    },
+    {
+      "url": "https://www.solledenergy.se/wp-content/uploads/2026/07/20240529_200912-1-scaled-1.jpg",
+      "role": "photo",
+      "alt": "Installation från Solled Energys webbplats",
+      "file": "04-photo.webp",
+      "key": "solledenergy"
+    },
+    {
+      "url": "https://www.solledenergy.se/wp-content/uploads/2026/07/20250710_193856-1280x2142.jpg",
+      "role": "photo",
+      "alt": "Installation från Solled Energys webbplats",
+      "file": "05-photo.webp",
+      "key": "solledenergy"
+    }
+  ],
+  "rating": null,
+  "trustpilot": [
+    4.7,
+    25,
+    "https://se.trustpilot.com/review/solledenergy.se"
+  ],
+  "reco": null,
+  "quotes_source": "https://www.solledenergy.se",
+  "video": null
+}
